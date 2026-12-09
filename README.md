@@ -25,25 +25,7 @@ A full-stack developer collaboration platform to discover talent, showcase proje
 
 ---
 
-## 📑 Table of Contents
 
-- [Overview](#-overview)
-- [Key Features](#-key-features)
-- [Screenshots](#-screenshots)
-- [Technology Stack](#-technology-stack)
-- [Architecture](#-architecture)
-- [Project Structure](#-project-structure)
-- [Getting Started](#-getting-started)
-- [Docker Setup](#-docker-setup)
-- [API Overview](#-api-overview)
-- [Authentication Flow](#-authentication-flow)
-- [Deployment](#-deployment)
-- [Security](#-security)
-- [Roadmap](#-roadmap)
-- [Skills Demonstrated](#-skills-demonstrated)
-- [Contributing](#-contributing)
-- [License](#-license)
-- [Author](#-author)
 
 ---
 
