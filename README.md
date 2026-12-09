@@ -29,7 +29,7 @@ A full-stack developer collaboration platform to discover talent, showcase proje
 
 ---
 
-## 📌 Overview
+##  Overview
 
 InColab is a full-stack developer collaboration platform designed to help developers connect, discover opportunities, showcase their work, and build projects together.
 
@@ -420,17 +420,15 @@ Never publish production credentials, access tokens, or encryption keys.
 - [x] Docker configuration
 - [x] Production deployment
 
-### 🚧 Planned — Future Improvements
+### Planned — Future Improvements
 
 - [ ] Real-time messaging using WebSockets / Socket.IO
 - [ ] AI-powered teammate recommendations
-- [ ] Hackathon and event discovery
 - [ ] Skill endorsements and ratings
-- [ ] Email notifications
 - [ ] Dark mode and enhanced mobile experience
 - [ ] Swagger / OpenAPI documentation
 - [ ] Postman collection
-- [ ] GitHub Actions CI/CD
+
 
 ## 🎓 Skills Demonstrated
 
