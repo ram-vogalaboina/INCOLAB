@@ -178,26 +178,54 @@ Frontend Updates
 
 ## 📁 Project Structure
 
-## 🏗 Architecture
-
-```mermaid
-graph TD
-    A[InColab / User Browser] --> B[index.html - Main Dashboard]
-    B --> C[login.html / login.css / login.js]
-    C --> D[Frontend Clients - auth, collaboration, notifications, projectsx, profile-photo]
-    D --> E[CSS - professional-polish.css, projectsx.css]
-    E --> F[assets / screenshots]
-    F --> G[backend / server.mjs]
-    G --> H[routes - API Routes]
-    H --> I[middleware - Auth, Rate Limit, Validation]
-    I --> J[controllers - Business Logic]
-    J --> K[services - 【entity-GitHub¦canonical_name=GitHub】, Notifications]
-    K --> L[models - Mongoose Schemas]
-    L --> M[validators - Input Validation]
-    M --> N[tests - Unit & Integration Tests]
-    N --> O[(MongoDB Atlas)]
-    G <--> P[Session Store]
-    G <--> Q[【entity-GitHub¦canonical_name=GitHub】 OAuth]
+```text
+InColab/
+      ↓
+├── index.html — Main Dashboard
+├── login.html / login.css / login.js — Login Page
+      ↓
+├── auth-client.js — Auth Logic
+├── collaboration-client.js — Workspace Logic
+├── notifications-client.js — Notifications
+├── projectsx-client.js — ProjectsX Feed
+├── profile-photo.js — Profile Photo
+      ↓
+├── professional-polish.css
+├── projectsx.css
+      ↓
+├── assets/
+│   └── screenshots/
+│       ├── dashboard.png
+│       ├── workspace.png
+│       ├── create-project.png
+│       ├── team-finder.png
+│       ├── login.png
+│       └── deploy.png
+      ↓
+├── backend/
+│   ├── server.mjs — Entry Point
+│       ↓
+│   ├── routes/ — API Routes
+│       ↓
+│   ├── middleware/ — Auth, Rate Limit, Validation
+│       ↓
+│   ├── controllers/ — Business Logic
+│       ↓
+│   ├── services/ — GitHub, Notifications
+│       ↓
+│   ├── models/ — Mongoose Schemas
+│       ↓
+│   ├── validators/ — Input Validation
+│       ↓
+│   └── tests/ — Unit & Integration Tests
+      ↓
+├── scripts/
+├── Dockerfile
+├── docker-compose.yml
+├── package.json
+├── .env.example
+└── README.md
+```
 
 ## 🚀 Getting Started
 
