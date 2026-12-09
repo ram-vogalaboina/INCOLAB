@@ -2,7 +2,7 @@ services:
   - type: web
     name: incolab
     runtime: docker
-    repo: https://github.com/ram-vogalaboina/InColab.git
+    repo: https://github.com/ram-vogalaboina/INCOLAB.git
     plan: free
     healthCheckPath: /healthz
     autoDeploy: true
