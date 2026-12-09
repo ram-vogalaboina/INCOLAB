@@ -31,7 +31,7 @@ A full-stack developer collaboration platform to discover talent, showcase proje
 - [Key Features](#-key-features)
 - [Screenshots](#-screenshots)
 - [Technology Stack](#-technology-stack)
-- [Architecture](#️-architecture)
+- [Architecture](#-architecture)
 - [Project Structure](#-project-structure)
 - [Getting Started](#-getting-started)
 - [Docker Setup](#-docker-setup)
@@ -39,7 +39,7 @@ A full-stack developer collaboration platform to discover talent, showcase proje
 - [Authentication Flow](#-authentication-flow)
 - [Deployment](#-deployment)
 - [Security](#-security)
-- [Roadmap](#️-roadmap)
+- [Roadmap](#-roadmap)
 - [Skills Demonstrated](#-skills-demonstrated)
 - [Contributing](#-contributing)
 - [License](#-license)
@@ -76,7 +76,7 @@ Whether you're a student looking for hackathon teammates, a developer exploring 
 | 📁 Project Discovery | Showcase projects and explore opportunities to contribute. |
 | 🤝 Collaborative Workspaces | Organize project collaboration in dedicated workspaces. |
 | ✅ Task Management | Create, assign, and track tasks across project workflows. |
-| ✉️ Team Invitations | Invite developers to collaborate on projects. |
+| ✉ Team Invitations | Invite developers to collaborate on projects. |
 | 💬 Messaging | Communicate directly with project collaborators. |
 | 🔔 Notifications | Receive updates about invitations, tasks, messages, and activity. |
 | 🔐 GitHub Integration | Authenticate through GitHub OAuth and connect your developer account. |
@@ -139,7 +139,7 @@ Explore the InColab interface.
 | Development Tools | Git, GitHub, npm, Visual Studio Code |
 | Deployment | Render, MongoDB Atlas |
 
-## 🏗️ Architecture
+## 🏗 Architecture
 
 ### High-Level Architecture
 
@@ -377,7 +377,7 @@ sequenceDiagram
     A->>U: Redirect to Dashboard
 ```
 
-## ☁️ Deployment
+## ☁ Deployment
 
 InColab is deployed using Render and MongoDB Atlas.
 
@@ -422,7 +422,7 @@ Security considerations implemented in the application include:
 
 Never publish production credentials, access tokens, or encryption keys.
 
-## 🗺️ Roadmap
+## 🗺 Roadmap
 
 ### ✅ Completed — Version 1.0
 
@@ -498,7 +498,7 @@ This project is licensed under the MIT License.
 
 See the [LICENSE](LICENSE) file for details.
 
-## 👨‍💻 Author
+## 👨💻 Author
 
 <div align="center">
 
@@ -517,3 +517,4 @@ SR University
 **Connect. Collaborate. Build Together.**
 
 </div>
+ ?
