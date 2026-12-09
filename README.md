@@ -480,9 +480,11 @@ This project is licensed under the MIT License.
 
 See the [LICENSE](LICENSE) file for details.
 
-##  Author
+
 
 <div align="left">
+
+##  Author
 
 ### Ram Vogalaboina
 
@@ -494,7 +496,7 @@ SR University
 
 *"I built InColab to help developers find their people — because great products are never built alone."*
 
-⭐ If you find InColab interesting, consider giving the repository a star!
+
 
 
 
