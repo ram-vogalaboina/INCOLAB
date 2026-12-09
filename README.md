@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Incolab — Developer Collaboration
 
 ProjectsX community updates, shared project workspaces, task boards, developer discovery, invitations, messaging, activity, and GitHub OAuth sync.
@@ -123,3 +124,7 @@ docker compose up --build
 For a public deployment, deploy the Docker image to a host that supports persistent environment variables and HTTPS. Configure `APP_URL` to the final HTTPS origin, `MONGODB_URI` to a managed MongoDB deployment, a unique `SESSION_SECRET` (at least 32 characters), a unique 64-character hexadecimal `TOKEN_ENCRYPTION_KEY`, and optional GitHub OAuth credentials. Update the GitHub OAuth callback to `https://YOUR_DOMAIN/auth/github/callback`. Do not use the local Compose MongoDB volume as the only production backup.
 
 The container health check calls `/healthz`; use the same endpoint for hosting-provider monitoring. Configure scheduled backups and point-in-time recovery with the managed MongoDB provider, restrict database network access to the application, and test restoring a backup before launch. The app repository includes deployment configuration, but publishing it requires a hosting account, domain, and secrets; no service is deployed automatically.
+=======
+# INCOLAB
+A full-stack developer collaboration platform built to connect developers and collaborate on projects
+>>>>>>> ea1245485d6bbadb5a64a2e3553aa94b6250edf0
