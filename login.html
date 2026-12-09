@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4fb">
+  <title>Sign in to INCOLAB</title>
+  <link rel="stylesheet" href="login.css">
+  <script src="profile-photo.js" defer></script>
+  <script src="login.js" defer></script>
+</head>
+<body>
+  <main class="auth-shell">
+    <section class="auth-showcase" aria-label="About INCOLAB">
+      <a class="brand" href="/login" aria-label="INCOLAB home">
+        <img class="brand-mark" src="atom-logo.png" alt="">
+        <span class="brand-wordmark" aria-hidden="true"><span>IN</span><span>COLAB</span></span>
+      </a>
+      <div class="showcase-copy">
+        <h1>Build better things<br>together.</h1>
+        <p>Bring your projects, tasks, and developer community into one focused workspace.</p>
+      </div>
+    </section>
+
+    <section class="auth-panel" aria-labelledby="form-title">
+      <div class="auth-card">
+        <div class="mobile-brand"><img class="brand-mark" src="atom-logo.png" alt=""><span class="brand-wordmark"><span>IN</span><span>COLAB</span></span></div>
+        <div class="card-heading">
+          <span class="eyebrow" id="form-eyebrow">WELCOME BACK</span>
+          <h2 id="form-title">Sign in</h2>
+          <p id="form-description">Pick up where your team left off.</p>
+        </div>
+        <div id="form-error" class="form-error" role="alert" aria-live="polite" hidden></div>
+        <form id="auth-form" novalidate>
+          <div class="field" id="name-field" hidden>
+            <label for="display-name">Your name</label>
+            <input id="display-name" name="displayName" type="text" autocomplete="name" maxlength="80" placeholder="How should we call you?">
+          </div>
+          <div class="field profile-photo-field" id="photo-field" hidden>
+            <label for="profile-photo-input">Profile photo <span class="optional-label">Optional</span></label>
+            <div class="photo-upload">
+              <div class="photo-preview" id="photo-preview">
+                <span id="photo-initials">IN</span>
+                <img id="photo-preview-image" alt="" hidden>
+              </div>
+              <div class="photo-upload-actions">
+                <button class="photo-select-button" id="photo-select-button" type="button">Choose a photo</button>
+                <button class="photo-remove-button" id="photo-remove-button" type="button" hidden>Remove</button>
+                <small>JPG, PNG, or WebP · up to 5 MB</small>
+              </div>
+            </div>
+            <input id="profile-photo-input" class="photo-file-input" type="file" accept="image/jpeg,image/png,image/webp">
+          </div>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="you@example.com" required>
+          </div>
+          <div class="field">
+            <div class="label-row"><label for="password">Password</label><span id="password-hint" hidden>At least 8 characters</span></div>
+            <input id="password" name="password" type="password" autocomplete="current-password" minlength="8" maxlength="128" placeholder="Enter your password" required>
+          </div>
+          <button class="submit-button" id="submit-button" type="submit">Sign in <span aria-hidden="true">→</span></button>
+        </form>
+        <p class="form-switch">
+          <span id="switch-copy">New to INCOLAB?</span>
+          <button id="switch-mode" type="button">Create an account</button>
+        </p>
+        <p class="security-note">
+          <svg aria-hidden="true" viewBox="0 0 16 16"><path d="M8 1.5 13 3.6v3.8c0 3-2 5.3-5 7.1-3-1.8-5-4.1-5-7.1V3.6L8 1.5Z"></path><path d="m5.7 7.7 1.5 1.5 3.2-3.3"></path></svg>
+          Your workspace is private to your account.
+        </p>
+      </div>
+      <footer class="auth-footer">INCOLAB <span>·</span> Make room for good work</footer>
+    </section>
+  </main>
+</body>
+</html>

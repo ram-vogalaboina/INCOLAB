@@ -1,0 +1,28 @@
+{
+  "name": "incolab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Incolab — Developer collaboration: projects, tasks, activity feed + GitHub OAuth sync",
+  "type": "module",
+  "main": "backend/server.mjs",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node backend/server.mjs",
+    "dev": "node --watch backend/server.mjs",
+    "check": "node --check backend/server.mjs && node --check backend/auth/password.js && node --check backend/auth/profile-photo.js && node --check backend/models/User.js && node --check backend/models/Workspace.js && node --check backend/models/Collaboration.js && node --check backend/models/ProjectPost.js && node --check backend/models/Notification.js && node --check backend/models/RateLimit.js && node --check backend/routes/auth.js && node --check backend/routes/workspace.js && node --check backend/middleware/auth.js && node --check backend/middleware/workspace.js && node --check backend/middleware/rate-limit.js && node --check backend/controllers/workspace.js && node --check backend/controllers/collaboration.js && node --check backend/controllers/project-posts.js && node --check backend/controllers/notifications.js && node --check backend/services/notifications.js && node --check backend/validators/workspace.js && node --check backend/validators/developer-profile.js && node --check backend/validators/project-post.js && node --check login.js && node --check profile-photo.js && node --check auth-client.js && node --check collaboration-client.js && node --check notifications-client.js && node --check projectsx-client.js && node --check scripts/keygen.mjs",
+    "test:auth": "node --test backend/auth/password.test.js backend/auth/profile-photo.test.js backend/middleware/auth.test.js backend/middleware/workspace.test.js backend/middleware/rate-limit.test.js backend/validators/developer-profile.test.js backend/validators/project-post.test.js backend/validators/workspace.test.js",
+    "keygen": "node scripts/keygen.mjs",
+    "setup:windows": "if not exist .env copy .env.example .env & notepad .env"
+  },
+  "dependencies": {
+    "connect-mongo": "^5.1.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-session": "^1.18.0",
+    "mongoose": "^8.5.0",
+    "passport": "^0.7.0",
+    "passport-github2": "^0.1.12"
+  }
+}
