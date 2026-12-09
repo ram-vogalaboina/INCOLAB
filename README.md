@@ -480,15 +480,15 @@ This project is licensed under the MIT License.
 
 See the [LICENSE](LICENSE) file for details.
 
-## 👨💻 Author
+##  Author
 
 <div align="center">
 
 ### Ram Vogalaboina
 
-B.Tech — Computer Science and Engineering  
-Specialization: Artificial Intelligence & Machine Learning  
-SR University
+###B.Tech — Computer Science and Engineering  
+###Specialization: Artificial Intelligence & Machine Learning  
+###SR University
 
 [GitHub](https://github.com/ram-vogalaboina) · [LinkedIn](https://www.linkedin.com/in/ram-vogalaboina-b51a45387/) · [Live Application](https://incolab.onrender.com)
 
