@@ -180,23 +180,19 @@ Frontend Updates
 
 ```text
 InColab/
-│
-├── index.html
-├── login.html
-├── login.css
-├── login.js
-│
-├── auth-client.js
-├── collaboration-client.js
-├── notifications-client.js
-├── projectsx-client.js
-├── profile-photo.js
-│
+      ↓
+├── index.html — Main Dashboard
+├── login.html / login.css / login.js — Login Page
+      ↓
+├── auth-client.js — Auth Logic
+├── collaboration-client.js — Workspace Logic
+├── notifications-client.js — Notifications
+├── projectsx-client.js — ProjectsX Feed
+├── profile-photo.js — Profile Photo
+      ↓
 ├── professional-polish.css
 ├── projectsx.css
-│
-├── atom-logo.png
-│
+      ↓
 ├── assets/
 │   └── screenshots/
 │       ├── dashboard.png
@@ -205,24 +201,28 @@ InColab/
 │       ├── team-finder.png
 │       ├── login.png
 │       └── deploy.png
-│
+      ↓
 ├── backend/
-│   ├── server.mjs
-│   ├── auth/
-│   ├── controllers/
-│   ├── middleware/
-│   ├── models/
-│   ├── routes/
-│   ├── services/
-│   ├── validators/
-│   └── tests/
-│
+│   ├── server.mjs — Entry Point
+│       ↓
+│   ├── routes/ — API Routes
+│       ↓
+│   ├── middleware/ — Auth, Rate Limit, Validation
+│       ↓
+│   ├── controllers/ — Business Logic
+│       ↓
+│   ├── services/ — GitHub, Notifications
+│       ↓
+│   ├── models/ — Mongoose Schemas
+│       ↓
+│   ├── validators/ — Input Validation
+│       ↓
+│   └── tests/ — Unit & Integration Tests
+      ↓
 ├── scripts/
-│
 ├── Dockerfile
 ├── docker-compose.yml
 ├── package.json
-├── package-lock.json
 ├── .env.example
 └── README.md
 ```
