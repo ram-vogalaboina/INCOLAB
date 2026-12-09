@@ -496,7 +496,7 @@ SR University
 
 ⭐ If you find InColab interesting, consider giving the repository a star!
 
-**Connect. Collaborate. Build Together.**
+
 
 </div>
  ?
