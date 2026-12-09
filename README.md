@@ -200,4 +200,3 @@ B.Tech — Computer Science & Engineering | AI & ML | SR University
 Connect. Collaborate. Build Together.
 
 </div>
-
