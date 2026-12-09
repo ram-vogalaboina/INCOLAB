@@ -482,7 +482,7 @@ See the [LICENSE](LICENSE) file for details.
 
 ##  Author
 
-<div align="center">
+<div align="left">
 
 ### Ram Vogalaboina
 
