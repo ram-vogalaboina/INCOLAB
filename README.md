@@ -179,52 +179,48 @@ Frontend Updates
 ## 📁 Project Structure
 
 ```text
-InColab/
-      ↓
-├── index.html — Main Dashboard
-├── login.html / login.css / login.js — Login Page
-      ↓
-├── auth-client.js — Auth Logic
-├── collaboration-client.js — Workspace Logic
-├── notifications-client.js — Notifications
-├── projectsx-client.js — ProjectsX Feed
-├── profile-photo.js — Profile Photo
-      ↓
-├── professional-polish.css
-├── projectsx.css
-      ↓
-├── assets/
-│   └── screenshots/
-│       ├── dashboard.png
-│       ├── workspace.png
-│       ├── create-project.png
-│       ├── team-finder.png
-│       ├── login.png
-│       └── deploy.png
-      ↓
-├── backend/
-│   ├── server.mjs — Entry Point
-│       ↓
-│   ├── routes/ — API Routes
-│       ↓
-│   ├── middleware/ — Auth, Rate Limit, Validation
-│       ↓
-│   ├── controllers/ — Business Logic
-│       ↓
-│   ├── services/ — GitHub, Notifications
-│       ↓
-│   ├── models/ — Mongoose Schemas
-│       ↓
-│   ├── validators/ — Input Validation
-│       ↓
-│   └── tests/ — Unit & Integration Tests
-      ↓
-├── scripts/
-├── Dockerfile
-├── docker-compose.yml
-├── package.json
-├── .env.example
-└── README.md
+## 🏗 Architecture
+
+```mermaid
+graph TD
+    A[InColab] --> B[Frontend]
+    A --> C[Assets]
+    A --> D[Backend]
+    A --> E[Config Files]
+
+    B --> B1[index.html - Main Dashboard]
+    B --> B2[login.html / login.css / login.js]
+    B --> B3[auth-client.js]
+    B --> B4[collaboration-client.js]
+    B --> B5[notifications-client.js]
+    B --> B6[projectsx-client.js]
+    B --> B7[profile-photo.js]
+    B --> B8[professional-polish.css]
+    B --> B9[projectsx.css]
+
+    C --> C1[screenshots/]
+    C1 --> C2[dashboard.png]
+    C1 --> C3[workspace.png]
+    C1 --> C4[create-project.png]
+    C1 --> C5[team-finder.png]
+    C1 --> C6[login.png]
+    C1 --> C7[deploy.png]
+
+    D --> D1[server.mjs - Entry Point]
+    D1 --> D2[routes/ - API Routes]
+    D2 --> D3[middleware/ - Auth, Rate Limit]
+    D3 --> D4[controllers/ - Business Logic]
+    D4 --> D5[services/ - 【entity-GitHub¦canonical_name=GitHub】, Notifications]
+    D5 --> D6[models/ - Mongoose Schemas]
+    D6 --> D7[validators/ - Input Validation]
+    D7 --> D8[tests/ - Unit & Integration Tests]
+
+    E --> E1[scripts/]
+    E --> E2[Dockerfile]
+    E --> E3[docker-compose.yml]
+    E --> E4[package.json]
+    E --> E5[.env.example]
+    E --> E6[README.md]
 ```
 
 ## 🚀 Getting Started
