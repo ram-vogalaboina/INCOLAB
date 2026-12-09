@@ -445,11 +445,13 @@ Dedicated workspace per project
 One hub for docs, discussions & team work
 
 Docker
+
 Dockerfile + Docker Compose
 Run entire app in one command, anywhere
 
 
 Production Deployment
+
 Render + MongoDB Atlas, live 24/7
 Real users can use it right now, worldwide
 
