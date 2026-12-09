@@ -1,148 +1,252 @@
-<<<<<<< HEAD
-# Incolab — Developer Collaboration
+# InColab — Developer Collaboration Platform
 
-ProjectsX community updates, shared project workspaces, task boards, developer discovery, invitations, messaging, activity, and GitHub OAuth sync.
+<p align="center">
+  <img src="atom-logo.png" alt="InColab Logo" width="100" />
+</p>
 
-## ProjectsX
-ProjectsX is a community feed for signed-in Incolab developers to share project achievements and list the roles and skills they need. A post is linked to one of the author's saved projects; only its public-facing name, description, and skills are shown. Workspace tasks and other private project data are not exposed in the feed. Developers can request to collaborate, and the project owner can accept or decline. Acceptance adds the developer to the shared workspace and project conversation.
+<h3 align="center">Connect. Collaborate. Create.</h3>
 
-## Final structure
-```
-Incolab/
-├── index.html                  # Frontend (served at /)
+<p align="center">
+  A unified collaboration platform empowering developers to connect, discover opportunities, and build meaningful projects together.
+</p>
+
+<p align="center">
+  <a href="https://incolab.onrender.com"><strong>Explore Live Application ↗</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/ram-vogalaboina/INCOLAB"><strong>View Source Code</strong></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Project-Live-success?style=flat-square" alt="Live Project" />
+  <img src="https://img.shields.io/badge/Node.js-18%2B-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-Backend-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
+  <img src="https://img.shields.io/badge/MongoDB-Database-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Deployment-Render-46E3B7?style=flat-square&logo=render&logoColor=black" alt="Render" />
+</p>
+
+---
+
+## Overview
+
+**InColab** is a full-stack developer collaboration platform designed to bring developers, ideas, and projects into one connected ecosystem.
+
+It provides a centralized environment for discovering developers, showcasing work, exploring collaboration opportunities, managing shared projects, and coordinating development activities.
+
+By combining developer networking with practical project management capabilities, InColab aims to make collaborative software development more accessible, structured, and productive.
+
+## Key Features
+
+| Feature | Description |
+|---|---|
+| **Developer Profiles** | Build and manage profiles highlighting technical skills and professional interests. |
+| **Project Discovery** | Explore projects and identify opportunities to contribute and collaborate. |
+| **ProjectsX Community** | Share development achievements, project updates, and collaboration opportunities. |
+| **Collaborative Workspaces** | Organize project information and coordinate team activities. |
+| **Task Management** | Create, assign, and track tasks throughout project development. |
+| **Developer Discovery** | Discover potential collaborators based on technical skills and interests. |
+| **Team Invitations** | Invite developers and manage project collaboration. |
+| **Messaging** | Communicate with collaborators within the platform. |
+| **Notifications** | Stay informed about invitations, updates, and collaboration activities. |
+| **GitHub Authentication** | Sign in through GitHub OAuth. |
+| **GitHub Integration** | Connect GitHub accounts and synchronize supported development information. |
+
+## Technology Stack
+
+| Layer | Technologies |
+|---|---|
+| Frontend | HTML5, CSS3, JavaScript (ES6+) |
+| Backend | Node.js, Express.js |
+| Database | MongoDB, Mongoose |
+| Authentication | GitHub OAuth, Express Sessions |
+| Session Management | express-session, connect-mongo |
+| Security | Password Hashing, Rate Limiting, Token Encryption |
+| Development Tools | Git, GitHub, npm |
+| Containerization | Docker, Docker Compose |
+| Deployment | Render |
+| Cloud Database | MongoDB Atlas |
+
+## System Architecture
+
+InColab follows a modular full-stack architecture that separates the client interface, server-side application logic, data models, and supporting services.
+
+```text
+InColab/
+│
+├── index.html
+├── login.html
+├── login.css
+├── login.js
+│
+├── backend/
+│   ├── server.mjs
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── services/
+│   ├── validators/
+│   └── tests/
+│
+├── scripts/
+│   └── keygen.mjs
+│
+├── auth-client.js
+├── collaboration-client.js
+├── notifications-client.js
+├── projectsx-client.js
+├── profile-photo.js
+│
+├── professional-polish.css
+├── projectsx.css
+│
+├── Dockerfile
+├── docker-compose.yml
 ├── package.json
-├── .env.example                # Copy to .env and configure
-├── .env                        # Local configuration (ignored by Git)
-├── .gitignore
-├── README.md
-├── login.html / login.css / login.js  # Sign-in and account creation
-├── profile-photo.js            # Resize and preview profile photos
-├── auth-client.js              # Signed-in profile and sign-out
-├── collaboration-client.js     # Shared workspace, developer discovery, invites, and messages
-├── notifications-client.js     # Persistent collaboration notifications
-├── projectsx-client.js         # ProjectsX community feed and collaboration requests
-├── projectsx.css               # ProjectsX feed, composer, and responsive styles
-├── Dockerfile                  # Node.js image and health check
-├── docker-compose.yml          # Local container rehearsal with MongoDB
-├── atom-logo.png               # User-provided atom logo
-├── scripts/keygen.mjs          # Generate session and encryption keys
-└── backend/
-    ├── server.mjs              # Express + Mongo + GitHub OAuth + static serving
-    ├── auth/password.js        # Scrypt password hashing and validation
-    ├── auth/profile-photo.js   # Validate profile photo data
-    ├── models/User.js          # Email/password accounts and profile photos
-    ├── models/Collaboration.js # Invitations, conversations, and messages
-    ├── routes/auth.js          # Register, login, profile, current user, logout
-    ├── middleware/auth.js     # Require an authenticated session
-    ├── models/Workspace.js     # Project / Task / Activity schemas
-    ├── models/ProjectPost.js   # Community project posts and collaboration requests
-    ├── models/Notification.js  # Persistent per-account notifications
-    ├── models/RateLimit.js     # Mongo-backed authentication rate-limit buckets
-    ├── controllers/workspace.js # Projects / Tasks / Activities CRUD
-    ├── controllers/collaboration.js # Developer directory, invitations, and messages
-    ├── controllers/project-posts.js # ProjectsX feed and collaboration requests
-    ├── controllers/notifications.js # Read and acknowledge notifications
-    ├── routes/workspace.js     # Authenticated project and collaboration APIs
-    ├── middleware/workspace.js # ownerId (session), requireCsrf, errors
-    ├── middleware/rate-limit.js # Mongo-backed login and registration limits
-    ├── validators/workspace.js # projectInput / taskInput
-    └── validators/developer-profile.js # Public developer profile validation
+├── package-lock.json
+├── .env.example
+└── README.md
 ```
 
-## Run
-```powershell
-npm.cmd install
-# Only copy the template if .env does not already exist.
-if (!(Test-Path .env)) { Copy-Item .env.example .env }
-# Configure MONGODB_URI. For a fresh setup, generate unique secrets and add them to .env.
-# Do not rotate secrets on an existing installation.
-npm.cmd run keygen
-npm.cmd start
-# Open http://localhost:3000
-# Create an account on your first visit, optionally add a profile photo, then sign in.
+## Local Development Setup
+
+Follow the instructions below to run InColab in a local development environment.
+
+### Prerequisites
+
+Ensure the following tools are installed:
+
+- Node.js 18 or later
+- npm
+- Git
+- MongoDB local instance or MongoDB Atlas account
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/ram-vogalaboina/INCOLAB.git
 ```
 
-## GitHub OAuth setup
-To use GitHub sync, configure a GitHub OAuth App with the homepage URL matching `APP_URL` and this authorization callback URL:
+### 2. Navigate to the Project Directory
+
+```bash
+cd INCOLAB
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure Environment Variables
+
+Create a `.env` file in the project root using `.env.example` as a reference.
+
+Configure the required environment variables:
+
+```env
+APP_URL=http://localhost:3000
+MONGODB_URI=mongodb://127.0.0.1:27017/incolab
+SESSION_SECRET=your_session_secret
+TOKEN_ENCRYPTION_KEY=your_encryption_key
+GITHUB_CLIENT_ID=your_github_client_id
+GITHUB_CLIENT_SECRET=your_github_client_secret
+```
+
+Use your own credentials and generated security keys. Never commit your actual `.env` file or expose private credentials.
+
+### 5. Configure GitHub OAuth
+
+Create or configure a GitHub OAuth application with the following local callback URL:
 
 ```text
 http://localhost:3000/auth/github/callback
 ```
 
-Set `GITHUB_CLIENT_ID` and `GITHUB_CLIENT_SECRET` in the local `.env`, then restart the Incolab server. The OAuth flow uses state and PKCE; access tokens are encrypted at rest. Repository sync also loads current-year contribution totals from GitHub GraphQL. Do not share or commit those credentials.
+### 6. Start the Application
 
-## Collaboration features
-- Notifications are stored in MongoDB and refresh while the app is visible. Invitations, messages, task assignments, and ProjectsX collaboration requests create notifications; users can mark one or all as read.
-- Assign tasks to a member of the selected project. The server verifies project membership before saving an assignee and notifying them.
-- Public developer cards show role, skills, availability, secure GitHub/portfolio links, and up to three achievements shared through ProjectsX. Only public ProjectsX posts are used as portfolio work.
-- Filter the ProjectsX feed by search text, required skill, project tech stack, project status, and team role.
-- Login attempts are limited to 10 per IP per 15 minutes; account registration is limited to 5 per IP per hour. Buckets are stored in MongoDB and expire automatically.
-
-## API endpoints
-| Method | Path | Used by |
-|---|---|---|
-| GET | /api/session | frontend CSRF bootstrap |
-| POST | /api/auth/register, /api/auth/login, /api/auth/logout | Account access |
-| GET | /api/auth/me | Current signed-in account and developer profile |
-| PATCH | /api/auth/profile | Update profile photo, role, bio, skills, availability, GitHub, and portfolio URLs |
-| GET/POST/PATCH/PUT/DELETE | /api/projects, /api/projects/:id | Projects |
-| GET | /api/projects/:id/workspace | Project tasks, team, and activity (owner or member) |
-| GET/POST/PATCH/PUT/DELETE | /api/tasks, /api/tasks/:id | Tasks Kanban |
-| GET/POST | /api/activities, /api/activities/project/:id | Activity feed |
-| GET/POST | /api/project-posts | Read the signed-in developer feed and publish an achievement |
-| DELETE | /api/project-posts/:id | Delete an update you authored |
-| POST | /api/project-posts/:id/interests | Request to collaborate on a posted project |
-| PATCH | /api/project-posts/:postId/interests/:interestId | Accept or decline a collaboration request |
-| GET | /api/developers | Registered developer profiles (no email addresses) |
-| GET/POST/PATCH | /api/invitations, /api/invitations/:id | Send, accept, and decline project invitations |
-| GET/POST | /api/messages, /api/messages/conversations | Project collaborator conversations |
-| GET/POST | /api/messages/conversations/:id | Read and send shared messages |
-| GET/PATCH | /api/notifications, /api/notifications/:id | Read and acknowledge notifications; use `read-all` to mark all read |
-| GET | /healthz | Liveness/readiness check; returns 503 when MongoDB is unavailable |
-| GET | /auth/github, /auth/github/callback | Connect GitHub |
-| GET | /api/github/status, /profile, /repos, /repos/:id/commits | GitHub panel |
-| POST | /api/github/sync, /repos/:id/project, /projects/rename, /disconnect | GitHub actions |
-
-## Notes
-- Profile photos are optional on sign-up. JPG, PNG, and WebP files up to 5 MB are resized in the browser before storage.
-- Developer discovery, project invitations, project membership, messages, and notifications are stored in MongoDB and scoped to authenticated accounts or collaborators. Messages refresh across accounts when opened and periodically while visible; live typing/push delivery and email notifications are not configured.
-- ProjectsX posts and collaboration requests are stored in MongoDB and are available only to authenticated accounts. Project workspaces remain private unless their owner accepts a collaboration request.
-- The developer directory exposes profile fields only, never email addresses.
-- Email/password accounts use scrypt password hashes and Mongo-backed sessions. GitHub OAuth configuration is optional unless you use GitHub sync.
-- server.mjs serves index.html from project ROOT (rootDir = parent of backend/). Do NOT move index.html into backend/ or frontend/ alone.
-- Node >= 18 required (global fetch, crypto.randomUUID, --watch).
-
-## Container deployment and operations
-The Docker image and Compose file let you rehearse the production build locally:
-
-```powershell
-npm.cmd run keygen
-# Put the generated unique SESSION_SECRET and TOKEN_ENCRYPTION_KEY values in .env.
-docker compose up --build
+```bash
+npm start
 ```
 
-For a public deployment, deploy the Docker image to a host that supports persistent environment variables and HTTPS. Configure `APP_URL` to the final HTTPS origin, `MONGODB_URI` to a managed MongoDB deployment, a unique `SESSION_SECRET` (at least 32 characters), a unique 64-character hexadecimal `TOKEN_ENCRYPTION_KEY`, and optional GitHub OAuth credentials. Update the GitHub OAuth callback to `https://YOUR_DOMAIN/auth/github/callback`. Do not use the local Compose MongoDB volume as the only production backup.
+Access the application at:
 
-The container health check calls `/healthz`; use the same endpoint for hosting-provider monitoring. Configure scheduled backups and point-in-time recovery with the managed MongoDB provider, restrict database network access to the application, and test restoring a backup before launch. The app repository includes deployment configuration, but publishing it requires a hosting account, domain, and secrets; no service is deployed automatically.
-=======
-# INCOLAB
-A full-stack developer collaboration platform built to connect developers and collaborate on projects
->>>>>>> ea1245485d6bbadb5a64a2e3553aa94b6250edf0
+**http://localhost:3000**
 
+## Production Deployment
 
-Yes — deployment is complete.
+InColab is deployed on **Render**, with **MongoDB Atlas** providing cloud database services.
 
-App: https://incolab.onrender.com
-Render deploy status: Live
-MongoDB Atlas database: connected
-Health check: {"status":"ok"}
-Core features tested successfully
-GitHub OAuth credentials configured
-The app is now hosted in the cloud and accessible online.
-Yes — INCOLAB is a cloud application.
+<p align="center">
+  <a href="https://incolab.onrender.com">
+    <img src="https://img.shields.io/badge/OPEN_INCOLAB-Live_Application-16A34A?style=for-the-badge" alt="Open InColab" />
+  </a>
+</p>
 
-Frontend + backend: hosted on Render
-Database: hosted on MongoDB Atlas
-App URL: https://incolab.onrender.com
-Data storage: MongoDB Atlas cloud database
-GitHub OAuth: configured through GitHub
+| Component | Deployment |
+|---|---|
+| Application Hosting | Render |
+| Database Hosting | MongoDB Atlas |
+| Source Code Management | GitHub |
+| Authentication Provider | GitHub OAuth |
+
+**Live Application:** https://incolab.onrender.com
+
+## Security & Reliability
+
+Security is incorporated into the application's backend and configuration practices.
+
+- Environment variables keep sensitive configuration separate from source code.
+- MongoDB-backed session storage supports persistent session management.
+- Password hashing helps protect user credentials.
+- Rate limiting helps mitigate excessive API requests.
+- Token encryption protects supported stored authentication tokens.
+- Sensitive configuration files are excluded from public version control.
+
+## Application Screenshots
+
+Explore the InColab interface and its core functionality.
+
+> Replace the placeholders below with screenshots of the deployed application.
+
+| Authentication | Main Dashboard |
+|---|---|
+| Add login screenshot | Add dashboard screenshot |
+
+| ProjectsX Community | Collaborative Workspace |
+|---|---|
+| Add community screenshot | Add workspace screenshot |
+
+## Project Objectives
+
+InColab is built around a simple idea: developers achieve more when they can find the right people and work together effectively.
+
+The project focuses on:
+
+- Connecting developers with shared technical interests.
+- Simplifying team discovery and project collaboration.
+- Providing an organized environment for managing development activities.
+- Encouraging knowledge sharing and community participation.
+- Bringing developer networking and GitHub workflows closer together.
+
+## About the Developer
+
+**Ram Vogalaboina**
+
+B.Tech — Computer Science and Engineering  
+Specialization: Artificial Intelligence & Machine Learning  
+SR University
+
+<p>
+  <a href="https://github.com/ram-vogalaboina">GitHub</a>
+  &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/ram-vogalaboina-b51a45387/">LinkedIn</a>
+</p>
+
+---
+
+<p align="center">
+  <strong>InColab — Where Developers Build Together.</strong>
+  <br />
+  <sub>Designed and developed with a focus on collaboration, engineering, and innovation.</sub>
+</p>
