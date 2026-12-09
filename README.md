@@ -178,7 +178,6 @@ Frontend Updates
 
 ## 📁 Project Structure
 
-```text
 ## 🏗 Architecture
 
 ```mermaid
@@ -221,7 +220,6 @@ graph TD
     E --> E4[package.json]
     E --> E5[.env.example]
     E --> E6[README.md]
-```
 
 ## 🚀 Getting Started
 
