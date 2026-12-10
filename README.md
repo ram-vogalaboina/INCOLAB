@@ -10,11 +10,7 @@
 
 A full-stack developer collaboration platform to discover talent, showcase projects, build teams, and manage collaboration in one place.
 
-<p align="center">
-  <a href="https://incolab.onrender.com/">Live Demo</a> ·
-  <a href="https://github.com/ram-vogalaboina/INCOLAB">GitHub Repository</a> ·
-  <a href="https://github.com/ram-vogalaboina/INCOLAB/issues">Report an Issue</a>
-</p>
+[**Live Demo**](https://incolab.onrender.com/) · [**GitHub Repository**](https://github.com/ram-vogalaboina/INCOLAB) · [**Report an Issue**](https://github.com/ram-vogalaboina/INCOLAB/issues)
 
 [![Node.js](https://img.shields.io/badge/Node.js-18%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
 [![Express.js](https://img.shields.io/badge/Express.js-Backend-000000?logo=express&logoColor=white)](https://expressjs.com/)
