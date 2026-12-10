@@ -72,7 +72,7 @@ Whether you're a student looking for hackathon teammates, a developer exploring 
 
 Explore the InColab interface.
 
-> Replace these screenshot placeholders with genuine screenshots of your running application.
+> 
 
 ### 1. Main Dashboard
 
