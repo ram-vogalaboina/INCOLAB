@@ -58,7 +58,7 @@ Whether you're a student looking for hackathon teammates, a developer exploring 
 | Project Creators | Share ideas and find contributors |
 | Open-Source Contributors | Discover projects and connect with developers |
 
-## ✨ Key Features
+##  Key Features
 
 | Feature | Description |
 |---|---|
