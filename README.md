@@ -10,7 +10,9 @@
 
 A full-stack developer collaboration platform to discover talent, showcase projects, build teams, and manage collaboration in one place.
 
-[**Live Demo**](https://incolab.onrender.com/) · [**GitHub Repository**](https://github.com/ram-vogalaboina/INCOLAB) · [**Report an Issue**](https://github.com/ram-vogalaboina/INCOLAB/issues)
+[Live Demo](YOUR_DEPLOYED_URL) ·
+[GitHub Repository](YOUR_GITHUB_REPOSITORY_URL) ·
+[Report an Issue](YOUR_GITHUB_ISSUES_URL)
 
 [![Node.js](https://img.shields.io/badge/Node.js-18%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
 [![Express.js](https://img.shields.io/badge/Express.js-Backend-000000?logo=express&logoColor=white)](https://expressjs.com/)
@@ -415,7 +417,7 @@ Never publish production credentials, access tokens, or encryption keys.
 GitHub OAuth Authentication
 
 OAuth 2.0 + Express Sessions + Encrypted Tokens
-Login in 5 seconds, zero password friction, bank-level session security
+Login in 5 seconds, zero password friction, Session-based authentication and protected routes.
 02
 Developer Profiles
 
