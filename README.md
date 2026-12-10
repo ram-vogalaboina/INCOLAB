@@ -76,37 +76,38 @@ Explore the InColab interface.
 
 ### 1. Main Dashboard
 
-![InColab Dashboard](assets/screenshots/dashboard.png)
+![Dashboard](screenshots/dashboard.png)
 
 *Developer overview, profile information, workspace summary, ProjectsX feed, and navigation.*
 
 ### 2. Collaborative Workspace
 
-![InColab Workspace](assets/screenshots/workspace.png)
+![Workspace](screenshots/workspace.png)
+
 
 *View projects, organize collaboration, and access workspace features.*
 
 ### 3. Create a Project
 
-![Create a Project](assets/screenshots/create-project.png)
+![Create Project](screenshots/create-project.png)
 
 *Create projects by providing a name, description, and required skills.*
 
 ### 4. Team Finder
 
-![InColab Team Finder](assets/screenshots/team-finder.png)
+![Team Finder](screenshots/team-finder.png)
 
 *Discover developers and explore potential collaborators.*
 
 ### 5. Login Page
 
-![InColab Login](assets/screenshots/login.png)
+![Login](screenshots/login.png)
 
 *Authentication interface with GitHub sign-in.*
 
 ### 6. Live Application
 
-![InColab Live Application](assets/screenshots/deploy.png)
+![Deployment](screenshots/deploy.png)
 
 *InColab deployed on Render with MongoDB Atlas.*
 
