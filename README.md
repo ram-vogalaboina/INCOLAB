@@ -109,7 +109,7 @@ Explore the InColab interface.
 
 ### 5. Login Page
 
-![Login Page](assets/screenshots/login.png)
+![Login Page](assets/screenshots/login.png.png)
 
 *Authentication interface with GitHub sign-in.*
 
@@ -120,11 +120,6 @@ Explore the InColab interface.
 *InColab deployed on Render with MongoDB Atlas.*
 
 
-### 6. Live Application
-
-![Live Application](screenshots/deploy.png)
-
-*Preview of the deployed InColab application.*
 
 ### 6. Live Application
 
