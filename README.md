@@ -74,11 +74,6 @@ Explore the InColab interface.
 
 > 
 
-### 1. Main Dashboard
-
-## Screenshots
-
-
 ## 📸 Screenshots
 
 Explore the InColab interface.
