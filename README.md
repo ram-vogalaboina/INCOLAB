@@ -72,8 +72,7 @@ Whether you're a student looking for hackathon teammates, a developer exploring 
 
 Explore the InColab interface.
 
-> 
-Explore the InColab interface.
+>
 
 ### 1. Main Dashboard
 
@@ -108,14 +107,6 @@ Explore the InColab interface.
 ### 6. Live Application
 
 ![Live Application](assets/screenshots/deploy.png)
-
-*InColab deployed on Render with MongoDB Atlas.*
-
-
-
-### 6. Live Application
-
-![Deployment](screenshots/deploy.png)
 
 *InColab deployed on Render with MongoDB Atlas.*
 
