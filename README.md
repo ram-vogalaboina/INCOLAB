@@ -76,14 +76,17 @@ Explore the InColab interface.
 
 ### 1. Main Dashboard
 
+## Screenshots
+
+### 1. Dashboard
+
 ![Dashboard](screenshots/dashboard.png)
 
 *Developer overview, profile information, workspace summary, ProjectsX feed, and navigation.*
 
 ### 2. Collaborative Workspace
 
-![Workspace](screenshots/workspace.png)
-
+![Collaborative Workspace](screenshots/workspace.png)
 
 *View projects, organize collaboration, and access workspace features.*
 
@@ -101,9 +104,15 @@ Explore the InColab interface.
 
 ### 5. Login Page
 
-![Login](screenshots/login.png)
+![Login Page](screenshots/login.png)
 
 *Authentication interface with GitHub sign-in.*
+
+### 6. Live Application
+
+![Live Application](screenshots/deploy.png)
+
+*Preview of the deployed InColab application.*
 
 ### 6. Live Application
 
