@@ -110,8 +110,6 @@ Explore the InColab interface.
 
 *InColab deployed on Render with MongoDB Atlas.*
 
-**Screenshot setup:** Create the `assets/screenshots/` folder in your repository and add the six images using the exact filenames shown above. The images will then appear in this section.
-
 ## 🛠 Technology Stack
 
 | Layer | Technologies |
