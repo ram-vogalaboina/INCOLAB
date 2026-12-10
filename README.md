@@ -73,9 +73,6 @@ Whether you're a student looking for hackathon teammates, a developer exploring 
 Explore the InColab interface.
 
 > 
-
-## 📸 Screenshots
-
 Explore the InColab interface.
 
 ### 1. Main Dashboard
